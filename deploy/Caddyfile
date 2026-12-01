@@ -1,0 +1,6 @@
+# O Caddy tira e renova o certificado HTTPS (Let's Encrypt) sozinho.
+{$DOMINIO} {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=31536000"
+	reverse_proxy app:8000
+}
